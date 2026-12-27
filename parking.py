@@ -6,6 +6,7 @@ MAX_LEN = MIN_LEN + 4
 
 
 def parking_fee(hours):
+    """Calculate parking fee based on parking hours and return the fee."""
     if hours <= FREE_HOURS:
         return 0
 
